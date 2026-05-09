@@ -7,6 +7,7 @@ export default function Home(){
             <img 
                 src="/hep-elektroslavonija.png" 
                 alt="HEP Elektroslavonija Osijek"
+                className="hero-slika"
                 style={{width: '100%', borderRadius: '6px'}}
             />
         </div>
