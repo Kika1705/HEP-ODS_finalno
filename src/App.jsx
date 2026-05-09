@@ -21,7 +21,7 @@ function App() {
         <Route path={RouteNames.TERENSKE_JEDINICE_PROMJENA} element={<TerenskeJedinicePromjena />} />
       </Routes>
       <hr />
-      &copy; HEP | <a href="https://github.com/Kika1705/HEP-ODS_FINAL" target="_blank" rel="noreferrer">Buhin Kristijan</a>
+      &copy; HEP | <a href="https://github.com/Kika1705/HEP-ODS_finalno" target="_blank" rel="noreferrer">Buhin Kristijan</a>
     </Container>
   )
 }
